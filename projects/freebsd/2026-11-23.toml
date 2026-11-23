@@ -1,0 +1,185 @@
+[ef7c9c88e99dbaaad718a2fb302354042c54260e]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[7396c23e5deb0713f02c7138834f5a5a963f9f08]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[77552467648aa06b8c9ac95fb45099630c2a769b]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[16e5fecccd0e79fe9439ab526745f23b31051c34]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "kern/kern_descrip.c-00"
+
+[8b25c9ed40daf5c1d75c8f08f815a3b267fb1364]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "kern/kern_descrip.c-00"
+
+[ddc7069ba5adf6e8f1536b3206030c12fa8eadd1]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "kern/kern_descrip.c-00"
+
+[a559977dfb37e01fb95a1386c7734eed72beec75]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[79f12b52d571e005e0447e9f2e060579939aedf3]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[916ecca56a92e6221320a5c27306da5baa133398]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[a69e1831c50c354c61274b26e9c5395e39234944]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+
+[75dce373664aea1206f68897a9eb1f6e638a85e3]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[a4a353f0d089d35aceeaf26df7ab436de20fc8cb]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[24e09265f9242965180c6c8b03f3c5c79acf1006]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[fe75f57be9a5f23c5a47601ca5249f1974c1e1a5]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[d689a4aad9cf058b7a842d53b71903b25201f2f0]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[951dcca4b40fb283f10eb93d9c5d3d721e6c0ed5]
+ac = "contrib"
+ac_section = "03-filenames_plain1"
+ac_pattern = "contrib/"
+
+[a6da18f838179bc5e691d583d56633aa3c357375]
+ac = "contrib"
+ac_section = "03-filenames_plain1"
+ac_pattern = "contrib/"
+
+[c7b2fd667952a2c7347b290922f1dededbbc620c]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[d50b9281d8c6c840c8227820d0a30c6d05384877]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[318895df272fa6d63ba2e5b5cc71e3b8a2bf9f5a]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[a343fc0ad029ad569919c8d500f72566acf9b66e]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[53a850a0d75fa6621be525a79ad821fa4b47e069]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+
+[ced5806515aacf17ec29a353edb0b86f8b8b4e40]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[d34baf1b5ca05611515db76370b96abbea3988a9]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[e6e4e05afb96ab8ccd0473a13ce5b23dc573390b]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+
+[86ba29785db25af729067aae3bcaab09aa386552]
+mc = "hardware"
+
+[36f7e87007da16b8f45b65b923b854eef50d9894]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/amd64/"
+
+[c0c2c80b647f712798c507cc76cbdf882c132a9c]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[927151737725e88b050bfcae17f8a38448869aa8]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[88d72ecb8554acfa7de1d2839e85c53a9db50c41]
+ac = "contrib"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/contrib"
+
+[3cd5f1b307ad497d409e1a98bddf28702b579a47]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netipsec/"
+
+[0df9a2d9498891977823d27b60071adbca29b796]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netipsec/"
+
+[1418aa4d84de9c509aa36f0c990ad96018111125]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/arm64/"
+
+[44c8a20fce22dc4e8393e18fd708ddfd1dd96fba]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/arm64/"
+
+[0eb5786319aa211b48d89937a12fa1a739474fa2]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/arm64/"
+
+[22554457440bcf26076c7996a6c3d92592d72b92]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/arm64/"
+
+[36a21d6da4b010a4fde2101d4041a8cc0de1d52a]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/arm64/"
