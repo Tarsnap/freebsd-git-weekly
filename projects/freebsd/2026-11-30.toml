@@ -1,0 +1,209 @@
+[b75ceca567d4914e2de71783ae749bd9860008d4]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[8a8a527296ca5a7245b7cb2093e813aeca0e0ef8]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/amd64/"
+
+[3343e51ada5b9fddda32aa21b82cae437c67423e]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[c54c8a5b564fab2aa4d8beacca94635d162f9eef]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[34b0e01a4e844573cc3b0b1dc2078237d16f7f68]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[f3cb62f798070570db00b51138873474c31bbc6a]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+
+[b65057a684eefbf5e60ed27783e273ceee5fde59]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+
+[cec350375d607a0a8fcfe0853419bf88d29ec3da]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+
+[3d35051f2901802ff8c3385b262ac541ba670a9c]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[cd6143bafbd828ac506ef728fd492f2a12634051]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[0b2cc30c8d0257d4e5c9c963405b709caf6f54f5]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[efda1295090df76a765af445f977e550eba3d4ed]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[a4ccfb23fa9bc1c256d93ef943df2e51cc16bca3]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "sglist-00"
+
+[7b8f10e05891a33fca78c05a6aea46c996601a91]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "sglist-00"
+
+[371926987733adeef1135a23adce574f27a0e56b]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "sglist-00"
+
+[e3ded948ad4153349ffc4c4a490fee58486dcdef]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[a9067a537fb2f664ac96d33bcb1b6d424a7116ed]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[3b0b9eba0422c9606c0c6fee7116daca037c7873]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[4bc351e3635bd5cd734cf76b397a0520888aceb0]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "nlm_prot_impl.c: Fix a crash caused by a bogus file handle-00"
+
+[71249b5f850fde4124ad2e47a9ce799994841c38]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[8c516175d61188a2c56c93186935c69842e3b3c5]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = ["sys/amd64/", "sys/i386/"]
+
+[30224686d611ab8c2fa30bce527805df56acbf79]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[d6b896e70983eb518891d55619f14db823fd95e6]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[e6d8f695774290bc6bb1aa18bf9250165725f899]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[d8569724dc0d04b9fd64419c71676a3803e6b4ea]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[ff4bc075ed40f9713a50f44b8046262e384741a2]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+
+[8b57cd4d41a00c17cfc616b3934774ab4dcf604e]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[96ac9c1cf05b16faf639d267eb1593268f62a4cc]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[e41e771cd2abae45f5d70e6d59024157f1f0f789]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[2da2fc3e3d7131c97014f046d82950c746ed6c16]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[d1e3d977c1daa5c188c07d4703c6f424eb89d2e9]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[ea161c3e6d8efb94f32ba5c743b057be1d7d583f]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[e590e2f3570b8fed91c916c93f51733cfc85c851]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[e87aab104b02b89c5a0eb602c08d779200cb111d]
+ac = "filesystems"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/fs/"
+
+[c6d75f9996dfa21cd2584c41eb200bde309ea185]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[efc319ce5a9b17b4414e454941e00b02160eddf5]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[1ba902d56e4c06e226e2ba3fec81fd111ddacdc8]
+ac = "doc"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*\\.[1-9]"
+
+[46019d494d7a5ceeb274963105a44931378f10de]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[60fa25d01fc46edb0528396c90826c7769988321]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[ec8ee3f70c2f27287a00b66da0e246f8ebedb3a1]
+ac = "userland"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.bin/"
+
+[a7dcbd213f9fda578c45d380a0eccfcd3c3c5ff7]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "nlm_prot_impl.c: Fix a crash caused by a bogus file handle-00"

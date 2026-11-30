@@ -396,7 +396,13 @@ end_including = "c9f9c4fe47bf17bb39d7ff3a200aadab6b69e60e"
 display_date_start = "2026-11-23"
 display_date_end = "2026-11-29"
 start_after = "c9f9c4fe47bf17bb39d7ff3a200aadab6b69e60e"
-end_including = "36a21d6da4b010a4fde2101d4041a8cc0de1d52a"
+end_including = "493c84741c45a5010f98cfffb823ad3ad290117d"
+
+[2026-11-30]
+display_date_start = "2026-11-30"
+display_date_end = "2026-12-06"
+start_after = "493c84741c45a5010f98cfffb823ad3ad290117d"
+end_including = "a7dcbd213f9fda578c45d380a0eccfcd3c3c5ff7"
 ongoing = true
 
 [2025-09]
@@ -471,7 +477,7 @@ display_date_end = "2026-12-31"
 include_spans = [
     2026-09-28,
     2026-10-05, 2026-10-12, 2026-10-19, 2026-10-26,
-    2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23,
+    2026-11-02, 2026-11-09, 2026-11-16, 2026-11-23, 2026-11-30,
 ]
 start_after = "6d7f0162bd5d25919cc18119a6e5a371acb2cf78"
 end_including = "4a0ec469934a5de60b9b540689703a698ac44105"
