@@ -1,0 +1,132 @@
+[d3f31227054000068446fcbb2a0fafee68b30c26]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "libexec/"
+
+[57726617b795b02329478fb268696ac955d85cb8]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = "release/.*"
+
+[bc0fb63de102a4fc5c38076a369a2e8aa61cabe8]
+ac = "filesystems"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/ufs/"
+
+[ae2fa55cfd6681953f59b0e2b831036c1b3ee5fe]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[245e35a90a3e9f4d7bf2541a8766d1bd31379f1d]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[77dee4e3e8e39b9c8c52851e979533a9f50086db]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+g = "powerpc/powernv-00"
+
+[380cfbfb7bd73add26ccb25f2c9af77b4b2f11fd]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+g = "powerpc/powernv-00"
+
+[ab90d307a2685c3714fd7e097f9b6f9c9b478c19]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+g = "powerpc/powernv-00"
+
+[d43a40f602c9402a260eec25bea2027aeb8d4d4f]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[ad5cb7605b9bb09d9d81127c326fbfafd32281a8]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[95112db646e9d3e47fecfd8c59db4fd42e317a92]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[0284bc45a5220f934cf4216cbcd0b41eea31bc7e]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[8b80155670c321fd1341ca2f01835ab5fcbf9606]
+ac = "filesystems"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/fs/"
+
+[55e7589afef29e702a5ac65774bcf5240af72147]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[428fb1c6f643d4f166c99aa4e0595543e7526262]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[4c86416e16dc0ff8fc8cdd2a27938448522e9152]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[d86a9f8b2e3fe54fd9aeb47b7cafd79cf8fd476d]
+ac = "reverts"
+ac_section = "00-reverts"
+ac_pattern = "This reverts commit \\b([0-9a-fA-F]{40})\\b"
+
+[19900380ec121d63b6bb8fee55ad07e588274116]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+
+[016ee4d2ffc96ef07beb84f4229fe81ab522d7eb]
+ac = "build"
+ac_section = "03-filenames_plain1"
+ac_pattern = "share/mk/"
+
+[1376c17523775355fd9267f9c0980da9fd295cbb]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[31407743a4b6ee1456108278015ccecd2097da43]
+ac = "filesystems"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/fs/"
+
+[98c0ac649fb04125d9a4852078b6e37eb5191cf1]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net/"
+
+[6983a587248a68c8b073bc4d18a42daa564f29d0]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[21fab071b9eb34d2cc6d18ffc074aec6980ab615]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[78565a66240311030eb1d061c6550d1d2bd454a8]
+ac = "style"
+ac_section = "01-style"
+ac_pattern = "[tT]ypo"
+
+[45c7a4e7820646daa182f33e80f128e2f4a332bd]
+ac = "filesystems"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/fs/"

@@ -32,6 +32,7 @@ ac_pattern = "sys/netpfil/"
 ac = "network"
 ac_section = "03-filenames_plain1"
 ac_pattern = "sys/netpfil/"
+g = "pf: fix error handling in pf_ioctl_addrule()-00"
 
 [cec350375d607a0a8fcfe0853419bf88d29ec3da]
 ac = "network"
@@ -80,6 +81,7 @@ g = "sglist-00"
 ac = "hardware"
 ac_section = "03-filenames_plain1"
 ac_pattern = "sys/dev/"
+g = "rge(4): Implement RTL8125 UDP hardware workaround-00"
 
 [a9067a537fb2f664ac96d33bcb1b6d424a7116ed]
 ac = "hardware"
@@ -126,6 +128,7 @@ ac_pattern = "sys/"
 ac = "hardware"
 ac_section = "03-filenames_plain1"
 ac_pattern = "sys/dev/"
+g = "snp(4): wake up the readers and pollers when the tty is gone-00"
 
 [ff4bc075ed40f9713a50f44b8046262e384741a2]
 ac = "admin"
@@ -207,3 +210,2212 @@ ac = "kernel"
 ac_section = "04-filenames_plain2"
 ac_pattern = "sys/"
 g = "nlm_prot_impl.c: Fix a crash caused by a bogus file handle-00"
+
+[5495a0a2f4e1ffa8f02629827c1348152969e892]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[bf96b5bfa8fa4fd8b90651c60d58dd09c860f1bf]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "snp(4): wake up the readers and pollers when the tty is gone-00"
+
+[5efc44813225283fa1d9d75d75abda96e5c27ece]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[162dcf946b157d529ed37a2c57ca18b25434c2ec]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[8a25b8b4e8e6e1378b877b430532e8fdfb0291ac]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[384d73b4dab8bda87c8e762a13afa815978ca44c]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[bea1eaf6354db4a1e1fcbb9954a5e10faff02ab3]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[e361fd8e5c9935806492b4a327d49d5e4da08c31]
+ac = "libs"
+ac_section = "05-summary-prefix"
+ac_pattern = "lib.*:"
+
+[99b47b18b2016233561ba2473628bad93cf08394]
+ac = "style"
+ac_section = "01-style"
+ac_pattern = "[tT]ypo"
+
+[8e243a92145c5c027a3ae02cd2bf5ea87d4a04f0]
+ac = "tests"
+ac_section = "03-filenames_plain1"
+ac_pattern = "lib/libc/tests/"
+
+[bd5b94f9536966018aa79474337884ab6c864612]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "usr.bin/.*/tests/.*"
+
+[e79b273db1a92542c4efb90ed80b92643e6ea2a6]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[b393df657811e724369507c566f4780d19c2ab21]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "kern.post.mk: Fix unprivileged ports module build-00"
+
+[832f45ff8891ad650d8638ff109014be61e84342]
+ac = "libs"
+ac_section = "05-summary-prefix"
+ac_pattern = "lib.*:"
+
+[53219044ae413bb32b95dcbe85f568b9871c9d44]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[69a5247f2928a41d62112668a84b6c3a6715d0e7]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "rge(4): Implement RTL8125 UDP hardware workaround-00"
+
+[c41ba5cd1585cf6e50921e5e421c01c17db670fa]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = ["share/misc/usb_vendors", "sys/dev/"]
+
+[2b4bc0ffe940569aaa6bed64054dd13ef483041f]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "kern.post.mk: Fix unprivileged ports module build-00"
+
+[c8198b5c1ed80f8815961a732a4f1dcd667691cd]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "procdesc_close(): leave a zombie parked at its debugger with it-00"
+
+[66f2f765dea8ffa0fbd7d8bdc1f948c87a9f5977]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[b00886b6498ee57d8335d46ecf3805e5333c7c2f]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[56d0faf2754f51c0e4fae8655e3d05a1936a560a]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[56d0da266ab9569b73ab149abd4e826556f194bb]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[07ae7601c303aae33ba468a95407dfbce507888a]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = ["sys/amd64/", "sys/powerpc/"]
+
+[878fab64edb0ee82f2a552d3c6374bc6d2398baa]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+g = "ipfw-00"
+
+[8802a769937fc18c0ef5667f805bef8e04a4481b]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+g = "ipfw-00"
+
+[cfe07ee4e54a7dc872d777b290b14e7afc8d6a36]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+g = "ipfw-00"
+
+[382da2d53b96723107fefbd5f57d9efeaf0af3f1]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[e983e6d05979c7ca24314447d8c2adb93f6bf06c]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net/"
+
+[4cd407fe52f2a24ff2535c6b1dfb4a60d439e9d8]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net/"
+
+[dc8b0ba2457eb54bea0735d8f8cda5295aac3047]
+ac = "contrib"
+ac_section = "05-summary-prefix"
+ac_pattern = "contrib/"
+g = "contrib/lutok-00"
+
+[5e4c3200cdc7feb31c55f67ec6756d33227f2ffe]
+ac = "contrib"
+ac_section = "03-filenames_plain1"
+ac_pattern = "contrib/"
+g = "contrib/lutok-00"
+
+[4b7dbdbb65a91877e76c377c7b97228e21b09516]
+ac = "contrib"
+ac_section = "05-summary-prefix"
+ac_pattern = "contrib/"
+g = "contrib/lutok-00"
+
+[f3d3ae5c2dc032f425738f7f03f72ac9c7f9cba5]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[6b2f09d0b9e0d0e73a860485e1de70131596173f]
+ac = "contrib"
+ac_section = "03-filenames_plain1"
+ac_pattern = "contrib/"
+
+[704c30247527f46e7dd49e79bf32049436eb85ee]
+ac = "contrib"
+ac_section = "03-filenames_plain1"
+ac_pattern = "contrib/"
+
+[2c0d153c9ec6eca5da0a5501a3ab0ff25542372e]
+ac = "reverts"
+ac_section = "00-reverts"
+ac_pattern = "This reverts commit \\b([0-9a-fA-F]{40})\\b"
+
+[ff3877b6a4a4d5544c0837b7fcaa719521f3790c]
+ac = "contrib"
+ac_section = "03-filenames_plain1"
+ac_pattern = "contrib/"
+
+[bbafd1a74525800f4a284a036ec3a214aad66268]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+
+[1695b2922b3fa1aac5316639c229e8de1df29ede]
+ac = "internal"
+ac_section = "03-filenames_plain1"
+ac_pattern = ["share/misc/committers-ports.dot", "usr.bin/calendar/calendars/calendar.freebsd"]
+
+[c858f92ff53b879fb6559b7e6cb2e45b3e0cbfa5]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[69511e1258e9e943cc51571331b6a0d7ced358cd]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[01326b1e5a793696282ed8a005ef1074307fb442]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[ebb8c70d658d27ea95f394f330c01e7b1557c758]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+g = "linuxulator/powerpc-00"
+
+[e23a5c12d0e841b859b728d0a77a36b4beb1bfc6]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+g = "linuxulator/powerpc-00"
+
+[3e7ecbfcd0fd6831b6b13ed282352ed282e2063d]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+g = "linuxulator/powerpc-00"
+
+[812dcfae7c77b1bae187815ca59093f3c1f15e1f]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+g = "linuxulator/powerpc-00"
+
+[c473e1c4b32bb6d0caaf43fb2fb98d86ad14604c]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[4f76f14763ae59f2434875f5ff00ad26d6dba23a]
+ac = "reverts"
+ac_section = "00-reverts"
+ac_pattern = "This reverts commit \\b([0-9a-fA-F]{40})\\b"
+g = "revert-pair-Merge commit 6573dd3f1ae9 from llvm-project (by ShengYi Hung)-00"
+
+[4dcabb07f81042c136cc233a641dfe40b30c0c79]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netipsec/"
+
+[6a839b4f3bf59e979d6b3c293e8b0973dc08efb6]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netipsec/"
+
+[1f581d4f4fe35221cf9a80ba744a1bacf495770e]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netinet/"
+
+[293dac30b9955d64cff74f3d31138950cc6bfafe]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+
+[cbfe766aac6f316007438c9f5557dd0c99bcbad3]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+
+[7bf79ed503b5fda5eff0da4fd9ed7757300af454]
+ac = "reverts"
+ac_section = "00-reverts"
+ac_pattern = "This reverts commit \\b([0-9a-fA-F]{40})\\b"
+g = "revert-pair-Merge commit 6573dd3f1ae9 from llvm-project (by ShengYi Hung)-00"
+
+[85cb379cb8c9c790ef5733b2be76531de56b1908]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "rge-00"
+
+[9e23d4f614ebefd9b1b6365222e6bc7bef21640b]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "rge-00"
+
+[58d07dca5651fe5756899fb89e2cf1e7eafa24b5]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "rge-00"
+
+[c8566cac99c60ed7f5d3d2d64fe648bbb8a9b3aa]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+
+[83fb90063c889f23a2a3b347b999e781060b1194]
+ac = "userland"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.bin/"
+
+[72cbfba1879c767d2c4dca965b04f1c153f20751]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[38ab6d47b7cbb3f51ae5b58cb03e54930cfd67f1]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "procdesc_close(): leave a zombie parked at its debugger with it-00"
+
+[a00bb4693a946015ccb70fbe54ca2319368b7bd9]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[9c707f3f78ebe94ac4aeadb8ca7ec334189bb2ab]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[939586b05b1370d26b3ea8e33eba25f26b22eea8]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[7ee8d41ebb2ffb13e50ea59fd5bc43155123f323]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[c13996daa541f04e2268de796200ac110219ad67]
+ac = "userland"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.bin/"
+
+[4eb4955c91324061fb8b69b2237f04f111797139]
+mc = "kernel"
+
+[a934b71773a2610a6cb01423937bd8684d141faa]
+mc = "hardware"
+
+[9d218535fa26899d4a06c4dd9b90974cc97bcdf0]
+ac = "doc"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*\\.[1-9]"
+
+[dbc1678cfa86c273ac0a9e72a63b486414051cb2]
+mc = "hardware"
+
+[3e92c787ef108f34e37430a9b67bf737011c8446]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[e98cdbff5e5349620b761962e0bed991f77da161]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[82fe1ffe61aa95c800b79d62ef7e51d4040897b0]
+mc = "hardware"
+
+[ae4f5920971a562472401cb4023534323c0c8a8b]
+mc = "hardware"
+g = "pcf: Remove the pcf(4) driver-00"
+
+[1aace369010ca04bd64ae04b3966998d25a6cfa4]
+mc = "hardware"
+
+[88c9cad88d8ede76a6cfd015abf64c30e1feb707]
+mc = "hardware"
+
+[7b91d56350dca6d59e5882391657cb016cb1a5f8]
+mc = "hardware"
+
+[2a625956abb175e45797afd9c98ecec167d909c1]
+mc = "hardware"
+g = "vte: Remove the vte(4) driver-00"
+
+[7bc1729b3b32d4d612699178f9bc24b3401366bb]
+mc = "hardware"
+
+[b39be2fe427db00f9a50e5433fa0b35b128d0e14]
+mc = "hardware"
+
+[5640776695c82e07e20ec0ffa43c582fb4535f0f]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[7fede8c66e94d1b7ef527318ee81fd2d95c2d683]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[8af1e998b38df7a1e98b2c4e47936717347fafb4]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[33d157b286f94d53174e5b822184cab98eb81c9f]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[19302bb934b573c7bffd4d45a668e3078a6c87ae]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[5c16b260b853fc2425a6af20107e553ab5c5d8c0]
+ac = "userland"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.bin/"
+
+[78eb3be5ce7a86c14d70dd8771d9d071080ca0b8]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+
+[6bd1b87e33f3a754907fdf94d53b22fceddbb561]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[0b3180fee87b75c85d2a102b04bb498747926d7e]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[d7deefe79cb5314f365aa16e8f96dac0258dd270]
+mc = "hardware"
+
+[ff07dc98195f4c26c42e4932fe0eee0ea8c469f9]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+
+[952bb5dc27203c5174a247f14dc395f1a1b7ac53]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+
+[6baa2c0ba3fa6172ee039766dec699e3880e9353]
+ac = "doc"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*\\.[1-9]"
+
+[6ace1471d5d4e7370ef4d0615230f54c01b23192]
+ac = "kernel"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/libkern/"
+
+[af767e42dbfef8176cdb27518aaa5671884f1ac0]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/x86/"
+
+[0307bad8e8ebcab961c98c3ef22015fc4799cf6b]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/x86/"
+
+[75a747d5e906bdfcc6aef15cb4ae742c78222caf]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[470a7ca99e8d6dd0cee51e05dea749123a15e05c]
+mc = "hardware"
+
+[4e5834f1f87ebd2f2ffa68c06707e2d6ea6fe27b]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[5574728b2fd5882577da5b541dc318a0b327722a]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[fb73a0c7b8ba14b34606457979d41c8256fedda1]
+ac = "tests"
+ac_section = "03-filenames_plain1"
+ac_pattern = "tools/test/"
+
+[52ff7f858abe06978dee859e7bac85240ed74e84]
+ac = "doc"
+ac_section = "03-filenames_plain1"
+ac_pattern = "RELNOTES"
+ah = 1
+
+[0a561698c01400eecae591cdaa7b72fa27fc4750]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+
+[7afb1fc23303c7bc90c7e79c966cecadddd6b550]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[9b9173c7e0952b9b0374e4590060b37dfc08f456]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "libexec/"
+
+[0461ed30c2a01257a2c799ec5c0f05899b00e9b4]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[6a079e1d87f226b2d6463a9f749546b5225ed7e6]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "procdesc_close(): leave a zombie parked at its debugger with it-00"
+
+[162f76d3846af5977b70022c5d3e8aa18f8ac909]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[05d2b052be4b0281d55061df400a39a12bd3461d]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net/"
+
+[69a8b1bbe311435b2f19003d08cc200c573cc8a7]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = ["sys/net/", "sys/netpfil/"]
+
+[7bda067b6017c767c88e790b5a98e06c3d6987e6]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+
+[6c5783d83c95a51d0b2845c3785c08a69d9be87c]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+fc = "network"
+fc_reason = "Need to be grouped with b65057a684eefbf5e60ed27783e273ceee5fde59"
+g = "pf: fix error handling in pf_ioctl_addrule()-00"
+
+[f801db3e58a5e310343a6d02e00d78a74148532c]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+fc = "hardware"
+fc_reason = "Need to be grouped with 2a625956abb175e45797afd9c98ecec167d909c1"
+g = "vte: Remove the vte(4) driver-00"
+
+[babaf12c51b0c2730db2d6ca64e94e7078c2040b]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net/"
+
+[028dcdf62b8596de5d2d7f217d2365e1cec59f19]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[7cce593ab3df8100f5072dac651a5d8bd1cf6487]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[5ff429a19ff177a34d630ceb046ee24366f09f78]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[6bd3a58f5fe6005697e7fc149c0a47c007f17ac0]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[05951ed76bfad0214951215b1d03f956dd8d8b3e]
+ac = "internal"
+ac_section = "03-filenames_plain1"
+ac_pattern = "ObsoleteFiles.inc"
+
+[c72102583a9a7881c5f992408dad6440840a8650]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netinet/"
+g = "tcp: update the send/recv pipes in hostcache during connection lifetime-00"
+
+[95e115d680c9a3a1d89f40c7c830ef9031129cf3]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netgraph/"
+
+[25086c55172cbc9bd8b403edd46c984da4419e8f]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[27dbfb9e7c5bc4b9990fd46b8d1879925ee325da]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[b808b9dbbc1be4617f95e64de156c68eadc54a74]
+mc = "kernel"
+
+[f981b3c9c679196117462303327e46583228db8c]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[f5f924ebd30937ca3935e2ed65c434a75f05b5ef]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "usr.bin/netstat/"
+g = "tcp: update the send/recv pipes in hostcache during connection lifetime-00"
+
+[1109b4c1f32c47d046a530af8f17b0197d5fa94b]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netipsec/"
+
+[b02932b2b17374037096bb3333bc3c8466dc7a7c]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[a4e4e991f5f116cb5233e4a1ca04eb20c993252f]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "imgact_binmisc-00"
+
+[4bcf56251b51a6e7c18da3223fc6d387159187cc]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "imgact_binmisc-00"
+
+[1e1b8210f44b0fb55a56e4a2ef0c5c5542227371]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "imgact_binmisc-00"
+
+[af0cb75b89dbed9c3f609e635b8a13f20aee472c]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "imgact_binmisc-00"
+
+[37c9274bf418f59e329c2c125eb7aab50709270d]
+ac = "doc"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*\\.[1-9]"
+
+[c29f74d81c9dbd5cadfd1ee55e6d4a49fd68c89d]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+fc = "hardware"
+fc_reason = "Need to be grouped with ae4f5920971a562472401cb4023534323c0c8a8b"
+g = "pcf: Remove the pcf(4) driver-00"
+
+[e19035a9c82509d73559b67c131692d382999da6]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[fe814492cbf0e43bacbaa5bad5b53d5085a4e716]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[fe6aade8013eb8c7d0d786f4247d8734c4af981e]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "ufshci-00"
+
+[1d8a003b0a399a0293eebb463a4820790e16288c]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "ufshci-00"
+
+[0aba8f079b1e9374d928d989a204ff65c1ead451]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "ufshci-00"
+
+[e1bc4ae1272332ed8ccaf0d4900f0b1cb945d789]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "ufshci-00"
+
+[e2c31fbc72e02d041df4e0c898cd0a98bf0c17a2]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "ufshci-00"
+
+[e76f099220153c661f4c7b84377c38e62fbd9c00]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[d419e4933f7c157756e497fbda17ee2a5fbf5d22]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[cbbbed6545063b224659a37da38a73f7de464096]
+ac = "contrib"
+ac_section = "03-filenames_plain1"
+ac_pattern = "crypto/openssl/"
+
+[a5416fccc9ec871d334960b40b49346db12b1f31]
+ac = "contrib"
+ac_section = "05-summary-prefix"
+ac_pattern = "crypto/openssl:"
+
+[5c0f48330925800059cef7b040d6ac13b52c9937]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+
+[9f4cc500382d675a5f8bf6031ce231384d906a80]
+ac = "libs"
+ac_section = "03-filenames_plain1"
+ac_pattern = "tools/tools/locale/"
+
+[ccc3f32baecfa452a8f52245f0254b2e1e609f37]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[2016fe89d190058a7b2e4b1052d60f338fa0157e]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[ee1b8f6e33e099e1de57b512ab7356224f006503]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[a82429cd613f1d2d8f36ee32e07c74f809790411]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[c6b49f387d9df1c7359a13b535fcf4d1409ac662]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[9bfe06a94105b07bc00f222a6e3655fa36b46af8]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[2e48a656ba0a59de57f15b62f48e3e26aeb32754]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[259f248089d27769e34f2252a5635e6b4cae6c85]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[4e19481cdb0ef25fe2888514cee9c6f901a81746]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[2004d3c5fc89714f61358035535cba033cca41ee]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[a98dfd38e9a0c064f7bee210453fb784a78956dd]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[d0daf8d45b7eead89a4f4c6303ec732addfe4b86]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[6393187abe681e25077f5bf6ea43ba9595cf3726]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[53fb81239c402ec10bd7efc53ba30445ff48c675]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[e20bde1e283ad57c078f2b1a287296614ead4254]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[46e746ae017284b0047d3f65b98b4d75a792f0a9]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[24f83c9b197eaadc711d40eac2665d6aee17cc24]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[80df82d2669db7e5019050466c97598914576aa1]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[9232dd97518350a1cb557d03d5b65f60d8cdeeac]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[da8333d14a8914c9bff13b8255444a5173b947e6]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[fbd52afc9e75d0f40d8018ab7b47c235b17adeee]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[f5d1186ae753758e5db287393a748337632edad3]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[615d5573c4e51ef4d96b9ec26552400b0eb9565c]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[21eaecc5e5351acba209eec9155e2ab4adcc6bf2]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[b7c95cf45d278b50112560eee967647e1edaddd6]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[9e30866b234dbd2973722b46c10619edbe727270]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[803018ee0f9b0037e8fb43ce8d2fd23bf41a5036]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[0cec67473461757b597ebdff632c0e1a758b671d]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[6303aac767212c146decfc593c65c9d24934e607]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[1a6eb1c3ef05b11e4085e91063a5e83461fd814f]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[e68d846518e73c848f374022823951f5d2111805]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[8d7f245b8c5be09879a40fe36bd40eb37bf4fa13]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[105c4267cd0b542ecf58c812c0759130813201a2]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[6a1b488a138bed34be285bb9ff4110e64c767635]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[290f6d3e094db7f4be14abc0f4c6c292be0b2e1a]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[86fd002bde6f8e4915744cccce2d231de41e43ce]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[18e85f27673b6301a074cd6938b60022522a8873]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[b263f4f10cbee9509a6671f5d5f5c0b029a31b98]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[92294b719993dc75657b988d2f77930c5026cb55]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[d738e62e2ffc9c8011ec4965336645aa310918d0]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[f864363b211624cd7bdd488867a7ae63cc75d034]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[fc16a7a0ea09c15629bab1a1cbd5618db1c56283]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[bf72e6f7f8efd001056ef7ae5ac827f9ce542832]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[14d27f38bb6a9aa48831216a3ae41552a555c4d0]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[ec4c8aebe673ed5b8271ff76f4f839dee8f4a8a0]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[be6b2bc0038a12ecd0cb8f98a331577b98fbf404]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[564d20966c44c59a404e0b21a6c7fc3d932ed0c4]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[a328ff2ca17b91c2fee7c40358f0a035027cfe72]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[779ddcd03fb134ab9f53400db04c203748ea442b]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[b8756ceb1ec17ee3a427a630c23a27a58c2ff6e4]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[c19cd5b0abee3e7ef37c9dda370bd77d03f8d942]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[adcc757d393e73c438a9d510e92df294cb0ca6f3]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[cd19fab44e4f081d88ee4821370422b55a0ec467]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[99f361f2bf40aba06ab3423ad5bf0ff223f6bfd9]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+g = "mpi3mr-00"
+
+[2ab5877e45d86037350774f8dfba4ef263b48758]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+g = "powerpc: use the register validity flags in the vector ptrace requests-00"
+
+[7a11a86d523d7072e2d82480c61ef4c9e7fab88c]
+ac = "contrib"
+ac_section = "05-summary-prefix"
+ac_pattern = "Merge "
+
+[7589cfee6def3381a86f652d196ae13ebe8a3127]
+mc = "network"
+
+[a1fbb469963b65924a6eb1aadc106331f2c28e7d]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[c5e0899d9908da5935cfaaade073d6911880fcb5]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[50eb68efcb473c8c20c016d618a8cd674d3706dc]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+g = "stdio: Implement ranges for wchar scansets-00"
+
+[c24ab9f32d9bb63b426f346cb5f28c00e63922c2]
+ac = "tests"
+ac_section = "03-filenames_plain1"
+ac_pattern = "lib/libc/tests/"
+
+[d32de73e3dba22f8f070410bde18c8313baa410f]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+
+[24f18915cffadf593b36482c3a18582d39eed009]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+
+[9143d19fa33a01ce299b838c0ecaf2c4e891d118]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+
+[7249630da951dd3cacc422d9d513d10b1adb1123]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+
+[f0a73867d7afb1995236fb8ef147c041dff19cd7]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[26b6624a6bc8fb95c25a633ff7eab173db099ac1]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+
+[17e9c00c79c512d03851bb5c7c51c1aa85fc1dcc]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net80211/"
+
+[b8544f537b96dbce31de02d40b3c7ff714b6d78a]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[ae987ea7f155309061f3741f9817fbb3c4c57e60]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net80211/"
+g = "net80211-00"
+
+[c4263463a8b6e0f8b4ed2cadf7411defe2d23745]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net80211/"
+g = "net80211-00"
+
+[ed05102fab5c5942b6f61e1d54e8c1ee2c684b51]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net80211/"
+g = "net80211-00"
+
+[a498a4a89d5fc1fc749168f98f44c7250d1e3859]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sbin/"
+
+[7ac4b467e611ecd7f1db3b257dcb7887aa5f3826]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net80211/"
+
+[26d09ba3e6567dcc06173222ee1a5b5020de8833]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net80211/"
+
+[4d5833adfd19189215e298beac3f8659b89f15a8]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netinet6/"
+g = "nd6: Periodically retry DAD for duplicated IPv6 addresses-00"
+
+[51b596242f03373771b7e7595d6eb8f22e30a4f5]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+
+[dc34894d4101cdd0b3948540dd331dbe133bff7c]
+ac = "tests"
+ac_section = "03-filenames_plain1"
+ac_pattern = "lib/libc/tests/"
+g = "libc: memstream tests: convert asset_stream() to actual assertions-00"
+
+[342ddce1a0e96dab554926985d2d3fe5e49f8a69]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+g = "stdio: Implement ranges for wchar scansets-00"
+
+[141e74291075785c7898763d33288b7fd8b9f06d]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = "release/.*"
+
+[28e18d2326b191a639f530f49c2c7321c44dc950]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[5771feba0e685c750951bc4f0f5be0b3e3f15d64]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[bbd77fe17088c6c2fa6d1822b60e3adf20ac9d43]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/arm64/"
+
+[289dd421362d1db63536e34c48d64b8797861131]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[a69b66a1b3f67d27c8f06287df18b15431e8dd7a]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[0c70d6d893e47ea4e366e9699a0becc3354e24fc]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[c02b474a4a1b119310d960f524519f5b9b0fe99c]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[fc892785ff58f1eb4897670c8961220bc956327b]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[c9203f29c0b15765a24231b1e20a65b2d17b4bce]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[06aa70db92c7965e07f5fcc773f247db55478290]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[9f01a07454e67e969acbfa49cc3efaffbf103cf8]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[c855b9431ffc1af81b2a135bcce4da5fb6b4f943]
+ac = "tests"
+ac_section = "03-filenames_plain1"
+ac_pattern = "lib/libc/tests/"
+
+[44202b888e81bef5077b4088c4d3eb1732d19f34]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+
+[88ef1ff308a21b198825d2f7581c27e7ef90e235]
+mc = "internal"
+
+[82417258d8a5f5999655b13b26f4e55aed31141c]
+ac = "tests"
+ac_section = "03-filenames_plain1"
+ac_pattern = "lib/libc/tests/"
+g = "libc: memstream tests: convert asset_stream() to actual assertions-00"
+
+[7a7733ff01cc43d23ada95bfebe28e17647696fc]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[6d3244ec2b637828c2832a8fd6b810c069ec59c7]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netinet6/"
+g = "nd6: Periodically retry DAD for duplicated IPv6 addresses-00"
+
+[2f76d2eb377ccec60f3f921c71107f81db90aa64]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netinet6/"
+
+[3d810fa261f1abb48201391d0880bb939a6482f1]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netipsec/"
+
+[0397c1abf5b3e272298bb0beab05492c50e36fc1]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[cefc83b7fdb829ec4382e4ad5c05454d1d216e38]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netinet6/"
+
+[4b3c3e9ef37c021bbd6c8ea3a43f4897613dac41]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[f6e3d4d631c134f32e0a0efd4cc3ee9c314c2e19]
+ac = "filesystems"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/fs/"
+
+[496b57cd1efeb0ead418d0e55bd45a954730b20e]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[3a1bfc39ad2e872514b5a054b91ad3ceb87f4236]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netipsec/"
+
+[2112d90be7a855d4c9f598409850d54583089de2]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = "release/.*"
+
+[71c723518d22b2ae9c9c7819aa2625af3532bba5]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+g = "stdio: Fix negated wchar scansets-00"
+
+[36c74bd9cf4f5bd31ba19519ccb87638c2d22f93]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netipsec/"
+
+[3cd5e9e4ee03bafea7b944b22dbbc0de07540e89]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netinet/"
+
+[63bb824430ed48552d130dfc1a9501329c50d033]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[3847674722b70bc2af997cda61bd015d4893177d]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[47f4884c3b00ac2823fc241b93d5946543140fba]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netipsec/"
+
+[9bf34822462933f11dccc7554f76d9727144fa48]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "stand/"
+
+[fa29f0c1900ca246268a03718027b2dc0085a401]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[365638b0d49835371e33da24ab41b3a0d69588d4]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "libexec/"
+g = "rtld: preserve the FP and vector registers in __tls_get_addr() on powerpc64-00"
+
+[d6fd89254a9138af2837d7ee95e7edc4ec1eeaf4]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "acpi: acpivar.h: Include ACPICA's acpi.h, remove the latter in consumers-00"
+
+[0c84e0f56544e71b11ac047eeeee79908c54f145]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[380912caf5e8764de4ad5bf7f317aaa59383dfa7]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[5cc3934f1e79f4576e569a10cd6678b981d40701]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[2cf4a4d68fe6774f31b549f28f9b007d0495aff5]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[7f74e2d83967f84c1c67a03f2ed1225e95288090]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[79d5c5beab281b225e29ce6fbc6128de781ba244]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+g = "linuxulator/powerpc: report the CPU family in AT_PLATFORM-00"
+
+[2d1fc194d5f11ff8c1fa567534601867a2eb2de6]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[fd9d481b5d527b0b0ad622a98e984c1dc05ec5ca]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[8797d718ef2d5f3d7ace7ed1598676137770018b]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "libexec/"
+
+[859cc75e61be2b0cc23747dce230759ed51bc307]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[b7fb50bf1634e5f520aece6e53dee256cc9e6902]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[5d61c47cfb72ec7d18ff42a5f28cc0cc6399de8b]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[2f5bd65495674101b21f471823e8799cca185bae]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[860f88a7be61798289bbb62fe80a243186c3c324]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netipsec/"
+
+[d0b3390be7a158410704549e1c69a6d93cb44886]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[320fdff2e6bef346d1dbb403f05c2106d69b87de]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[aad2ea36592611a11bdd690b0c8697b4093755f8]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[8bfeff9e4b985199f58ad9c1cd24ae4e584ce38b]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[c5917853354369d9537c5a5aee4f0d2854325ed4]
+ac = "style"
+ac_section = "01-style"
+ac_pattern = "[tT]ypo"
+fc = "libs"
+fc_reason = "Need to be grouped with 71c723518d22b2ae9c9c7819aa2625af3532bba5"
+g = "stdio: Fix negated wchar scansets-00"
+
+[793da13771a54b593461a43c0e4401bb7ca4d63c]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+
+[592f9bc55f6f712625f9e573cf48096e2a539441]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[f149c4b6c5443ed57b70a6d3cba930bea1d31030]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[3cd9170882a729fb249747d04a192b69fb5ded52]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+g = "Acutally connect the libdevdctl tests to the build-00"
+
+[93f8c45c0314e1a78eb2f19074659d0f3efb2f3b]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "bin/.*/tests/.*"
+g = "pkill: Convert pgrep / pkill -j tests to ATF-00"
+
+[9b5f148fd7087ef9fe6d4921db153fc2e0e8149e]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[1da516fd1a1b61117778ef4c3bdc6cb8783fe348]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[0594817fde2169afd0726475421467804bbcecef]
+ac = "filesystems"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/fs/"
+
+[7fbe13e9c853962401312adbf8269df099cefa3f]
+ac = "reverts"
+ac_section = "00-reverts"
+ac_pattern = "This reverts commit \\b([0-9a-fA-F]{40})\\b"
+
+[4626dd3d007ec52b80492892098b377a8f1a4564]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[2179d32828db07a0a6e5aec8e4b22ad65f851246]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[c467e6357a28d724c5f9c7ab7c568280fa4f673f]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[22aad251ed64668e1f889daa98870d0844674922]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "dtrace/powerpc: refuse pid tracepoints that would need a single step-00"
+
+[0d232f6200b419bafb69d858a9d1bda12e73d2a9]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[ecf639ed380fb0120c6d90d53f1449115bc5e69a]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[970fb1d7ad9e62c711f042c863b31341352ad2fc]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[2ba7ebe6ac70b900250946470ce6f99c95bd18cb]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+g = "Acutally connect the libdevdctl tests to the build-00"
+
+[5c24fdde6edbb8fcdac4ce4ec4a81f48a3c3f60c]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+g = "bsdinstall-00"
+
+[73cee3d0efb35aeb117c9fdb959628f65d4604d8]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+g = "bsdinstall-00"
+
+[acdedb7f215b31a8981498e3f7e503c502335634]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+g = "bsdinstall-00"
+
+[6255527771eea4008b5e6706565c3f6a3e58b4b4]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+g = "bsdinstall-00"
+
+[394e8617f02c9b1cb3a16e99610a7487daa2eacb]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+g = "bsdinstall-00"
+
+[a4c9e53a393505c22126f2a929e0087d9a9296f7]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[7fc5b4ede707a34816113e81dcfaf255e6264e58]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+
+[9ffe2919e6b61a2bdea0bac3db38378ad3bf615c]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+g = "bsdconfig: Resolve GEOM ids and names without scanning-00"
+
+[f74e0184df8cbf39b72fa4b4eab36137e807790e]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[e601eb9e41f9fe9160f077724638f442380b5a6a]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+
+[d93bcb6b8f3b9c31c7dc75c341f26d97407ba349]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[43c2e0f11c8fc0669742593bdd40797dff6cdb2c]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+fc = "kernel"
+fc_reason = "Need to be grouped with d6fd89254a9138af2837d7ee95e7edc4ec1eeaf4"
+g = "acpi: acpivar.h: Include ACPICA's acpi.h, remove the latter in consumers-00"
+
+[ebaa1f1b00d9a112f4ca9cff327aafe8b746a0b3]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+fc = "kernel"
+fc_reason = "Need to be grouped with d6fd89254a9138af2837d7ee95e7edc4ec1eeaf4"
+g = "acpi: acpivar.h: Include ACPICA's acpi.h, remove the latter in consumers-00"
+
+[02f3565d51a70085d8ebf9fa79e811d2ac8ec62a]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = ["sys/amd64/", "sys/arm64/", "sys/riscv/"]
+
+[f5c22a92bfbcad347c66a79a456bc522eb4b1f78]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[f260c85030414b783018bd3999747c59124425b1]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+
+[de89d4ab0773cc0b68ed191c2184621e2db060f6]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "etc/"
+g = "bsdconfig: Resolve GEOM ids and names without scanning-00"
+
+[512f019c9bc8a8e8234a87003b611d50fae75b62]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[d394c17baab8f80369775185fa5f32a213bc665e]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[18f4c84fef10a6a4b491077584a079e442fdcc06]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[59b06a9cc4f74a69ea8208dc1ad8fa6683bb4ae2]
+ac = "style"
+ac_section = "01-style"
+ac_pattern = "[tT]ypo"
+fc = "tests"
+fc_reason = "Need to be grouped with 93f8c45c0314e1a78eb2f19074659d0f3efb2f3b"
+g = "pkill: Convert pgrep / pkill -j tests to ATF-00"
+
+[44062d2ee959b0cbd91bef68f0ea8e9408e90b5d]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "kern.post.mk: Fix unprivileged ports module build-00"
+
+[3ac82ee8d84edd38d759e476f514bcd34287943b]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+g = "powerpc: use the register validity flags in the vector ptrace requests-00"
+
+[ea1af5727c59a50646b928e690f581a8180e7ac6]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "libexec/"
+g = "rtld: preserve the FP and vector registers in __tls_get_addr() on powerpc64-00"
+
+[92e3711fa2237997aa5c6a333a8b056f3361cda4]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[e486047212fa6faeed34d6f475ae25d7c396bc6b]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[c24e475dec9b7e15dabd2176d994d6bd9c8d4aff]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+
+[c7d14d149429b2cbd6a55656b1979b9280cd07b4]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[5b04de7c4d12cfcba4dd3f7b8a2cda886e8ffd31]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+
+[848000b6ebfe913fdbc87a753f6febf638f67480]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "libexec/"
+
+[c5a3d79226217e2f90467dedf232eb0c86a42c93]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netinet6/"
+
+[e265686273085f3e0950eeb1d0baea7068a1d063]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "LinuxKPI-00"
+
+[c402edf86e0aea097fbdead3f6c0eafed62492e0]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "LinuxKPI-00"
+
+[a6a3bfe646bd7a7d7d18a83d7ef2034efe946dc0]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "LinuxKPI-00"
+
+[196fcf7ef98917ade21e9c3c3db5f5dda3c87441]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "LinuxKPI-00"
+
+[ccb94bcda1d7f2e65291ea446acfbb039ade0c17]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "LinuxKPI-00"
+
+[27a4387680d771e301d267d8157e9caf0c319220]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = ["sys/amd64/", "sys/arm64/", "sys/dev/", "sys/riscv/"]
+
+[4e13bc5737ac3ee9461510b7faf594f9432852cd]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+
+[2bdde76281130e8d2c4579f289179da44782cf85]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[bc74bf7c81983e29d3db0131357f56abc7e5b152]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+g = "pkg-00"
+
+[94a83b0be10654bccf0da7f4014dd847e0d925f5]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+g = "pkg-00"
+
+[354fe37781c7bacc9672bc7e4c8426eabbd8bb2e]
+ac = "admin"
+ac_section = "04-filenames_plain2"
+ac_pattern = "usr.sbin/"
+g = "pkg-00"
+ah = 1
+
+[283271884581fd92b653ecfee47697826216dc4b]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netgraph/"
+
+[b42365b7e096dd45a74c402791e9698081cc00b9]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netgraph/"
+
+[7d8b5bd3f15ba99343e2d93c53ac73cc4bc550f0]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "libexec/"
+g = "bootpd(8): add minimal RFC1542 support and improve multihoming-00"
+
+[574941c931acd7fcd4b4193e7c84a4a0b71b172b]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = ["sys/netinet/", "sys/nfs/"]
+
+[a29517190335fb88d3e654e42610090fc6f1170b]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[e2b522651284e49efdcf350c9b93602df4f84b13]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[585334b6322738b18036c304a3960cafc830feea]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "sockets: don't accept uio from kernel senders, only mbufs-00"
+
+[c4f9e0003a1b5f4597eb3f3bbe9f9af0a8f5038b]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net/"
+
+[cb67601b995c65ca5fd56c2cdd586c52aa7e1448]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[7ccc2882b2b0f4a609193edc80178537f71f0448]
+ac = "libs"
+ac_section = "04-filenames_plain2"
+ac_pattern = "lib/"
+
+[e02b6be93ae7baf57ca815fd7f9e4f746127fe72]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+
+[1b494ac86389da4820288231953ba9a393f93672]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netpfil/"
+
+[9be24df73395daedacdf3e5c4ac49d62e12aae2d]
+ac = "tests"
+ac_section = "02b-filenames_wildcards2"
+ac_pattern = "tests\\/.*"
+
+[3439036e119b295a9d35114a2e516476a5dab760]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "sockets: don't accept uio from kernel senders, only mbufs-00"
+
+[a7d78495d67196dc4bff7ed7944b9421c201b1e6]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[a2d152cff3b04028fd1f510416a6b77b6e825b24]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/x86/"
+
+[cfe8215eaebc7c531b071b9f9b60203fa6ab99d2]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/x86/"
+
+[1e367a380153bd1147a72a3b208d68641e597f6b]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/amd64/"
+
+[55184423f93f7832681cbe5d55caa0f5789d44aa]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/amd64/"
+
+[6a5f3834108a779070efbabbac2689373a6705c1]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/amd64/"
+
+[586f0335b9bb23d89f03e1a9388b03baea7fe789]
+mc = "filesystems"
+
+[b8ae1c6fcecbc21964ebf958d02d76ebe3a17620]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+
+[1a951250ed7934e9acdd0fa1ac6bc2bb09bf94a2]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "libexec/"
+g = "bootpd(8): add minimal RFC1542 support and improve multihoming-00"
+
+[d4452259e75f3891b77302270e6f69057e2d9f2e]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "libexec/"
+g = "bootpd(8): add minimal RFC1542 support and improve multihoming-00"
+
+[6c3c05c5f131637b95574faead1bf3219978ad1d]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "libexec/"
+g = "bootpd(8): add minimal RFC1542 support and improve multihoming-00"
+
+[e5d1bcf5c168e3c02eff49e2521d25286c3b02d2]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "libexec/"
+g = "bootpd(8): add minimal RFC1542 support and improve multihoming-00"
+
+[ba0212297e663039e4a88c13dd59dfb803c94fc2]
+ac = "contrib"
+ac_section = "03-filenames_plain1"
+ac_pattern = "contrib/"
+
+[b82b4c2fab4706848e07557550f89b90970274cd]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net/"
+
+[29abde9b4d1d36e28cc5d936e93e280c6fd1df00]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+g = "linuxulator/powerpc: report the CPU family in AT_PLATFORM-00"
+
+[267071fd165c7f28db072ac72609a1dd5c255009]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "dtrace/powerpc: refuse pid tracepoints that would need a single step-00"
+
+[fa195426bdfae93070ffa3f3fba03330194b601f]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[b0c8b669491613dbf3ae8c146342cfda8415913e]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "libexec/"
+g = "bootpd(8): add minimal RFC1542 support and improve multihoming-00"
+
+[4e4ae3cc74b0c0a4e9c08d2d250fc7445e7e1e74]
+ac = "admin"
+ac_section = "03-filenames_plain1"
+ac_pattern = "libexec/"
+g = "bootpd(8): add minimal RFC1542 support and improve multihoming-00"
+
+[489139b783a522024328560f83b5815e066797b4]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[2960982e6c6ad3d61cb09636410d60f1e5d65870]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[9e1a4f5693272460f56eca4ce7ce9d4467b51612]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/netinet6/"
+
+[694f3ac6112c4d8f67cbfe59621360b77046e336]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[15f3cd95eb44208c2f5405fb9ccab5e8baccfee2]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[b9b0cab1f75882b21f090fa467b889083cc67b72]
+ac = "filesystems"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/fs/"
+
+[1875480cd3ff823e6d53843cc0ef5b38d2c18b83]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[b50c2ed425e85abfc652f7c5b7d6e2f8537727a1]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[cbe077708b14d59389bc19d1242a02f7a9863d9e]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[1ff1ba5b95111d4810fbede12dd12e653c6cfa75]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[56e4c92d5412f231c4e2411e22184d57a0d3c0e3]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "sdt: skip one more frame on powerpc64-00"
+
+[45dbec2695a97feccc5f8c7b1ee30d409185097e]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[207a5f02173295ee96f49df605fd686e116aadad]
+mc = "hardware"
+
+[122e0774935a31f18755c3c47285bb7af8672099]
+mc = "hardware"
+
+[4889a8570d37d1d00329a398a41da58c8756a477]
+ac = "contrib"
+ac_section = "05-summary-prefix"
+ac_pattern = "MFV:"
+
+[1eb959c52c684dfa8f3efd17897fba70c006d62e]
+ac = "internal"
+ac_section = "03-filenames_plain1"
+ac_pattern = "ObsoleteFiles.inc"
+g = "ObsoleteFiles.inc: Correct two old paths-00"
+
+[7c41d571d78e902d69772b4c9c8659e74ef38cf6]
+ac = "filesystems"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/fs/"
+
+[b60bc89e2d76cc7995593d0c376b2522fddc6dce]
+ac = "style"
+ac_section = "01-style"
+ac_pattern = "[tT]ypo"
+
+[58d6133853eb31dfa562be137a0b4fe0331554f9]
+ac = "filesystems"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/fs/"
+
+[03a8428afd467cfdeebce05257e0b79c189f8fce]
+ac = "contrib"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/contrib"
+
+[8b2291704128146d2087ab7dd06a5ed4cd23328e]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/net/"
+
+[3fd1786540ea49b2a555805dfe1d1524494103a4]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[31a1632f65bdad8f1634173dab1cd673ecb5caf1]
+ac = "internal"
+ac_section = "03-filenames_plain1"
+ac_pattern = "ObsoleteFiles.inc"
+g = "ObsoleteFiles.inc: Correct two old paths-00"
+
+[5a1b31c7b1d99303a663deed44c856859e906cd5]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+
+[629ec2b4198309b68b6630fbb2f588b5605d20bf]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[99256eafb090f8ebd20695d27408dc3a5f14717c]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[e9373c17f85baad934f19c654f2e1105ac159f71]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+g = "sdt: skip one more frame on powerpc64-00"
+
+[048b8adf23797ac3f88487b9215554d7242d4c25]
+ac = "kernel"
+ac_section = "04-filenames_plain2"
+ac_pattern = "sys/"
+
+[c1aa423a65f1af41a38ed9c44a72d080234babd6]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/powerpc/"
+
+[f8cffd3e66fcfe0c812b72eedfd3eec7adb50366]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+
+[bb96c062da911150ab5f803e3e5ecc3e3c6ae2ec]
+ac = "doc"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*\\.[1-9]"
+
+[1ddf05ee8bb2f1ec883ae755ef491d2740d34bf5]
+ac = "build"
+ac_section = "02-filenames_wildcards"
+ac_pattern = ".*Makefile"
+
+[9a86c6108b446a29ae02aef9cac8577d345977f8]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[ca8686cc1c2d06d5d908ea6e3dd0f46b0b91dddb]
+ac = "libs"
+ac_section = "03-filenames_plain1"
+ac_pattern = "tools/tools/locale/"
+g = "locale-00"
+
+[fc830a6f390357a1e115141d91b8034745c99df3]
+ac = "libs"
+ac_section = "03-filenames_plain1"
+ac_pattern = "tools/tools/locale/"
+g = "locale-00"
+
+[1fbeabd40579e0c1a07c8c4e7cc03813ce3a1995]
+ac = "libs"
+ac_section = "03-filenames_plain1"
+ac_pattern = "tools/tools/locale/"
+g = "locale-00"
+
+[b592ada24d9b07b9852045135eba32801d340fd2]
+ac = "libs"
+ac_section = "03-filenames_plain1"
+ac_pattern = ["share/colldef_unicode/", "share/ctypedef/", "tools/tools/locale/"]
+g = "locale-00"
+
+[66d382001f606a90ca138506b569222e605c4e6c]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[1a51fd7870c2bfc8a79ca9fd84a6c1ea3cc313c1]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[7d5c3cf5c4aada6bf80b8f9c1416bb7036f2212f]
+ac = "hardware"
+ac_section = "03-filenames_plain1"
+ac_pattern = "sys/dev/"
+
+[ba5f4f4a9ee3628812e7f6b673dd2c4c99a7140c]
+ac = "network"
+ac_section = "03-filenames_plain1"
+ac_pattern = ["sys/net/", "sys/netinet6/"]
